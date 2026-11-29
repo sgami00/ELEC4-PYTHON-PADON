@@ -1,10 +1,10 @@
 
 # ELEC 4 – Python Programming
 
-**Student Name:** YOUR FULL NAME  
-**Section:** IV-BSIT A/B/C  
-**Course:** ELEC 4 – Python Programming  
-**Instructor:** Carl Gustaf Patrik B. Ferrer
+MARTIN ANGEL S. PADON
+Section: IV-BSIT B  
+Course: ELEC 4 – Python Programming  
+
 
 ## About the Repository
 
