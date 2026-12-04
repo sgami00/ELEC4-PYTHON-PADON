@@ -1,0 +1,5 @@
+2026-001|Alex Santos|BSIT B|91.50
+2026-002|Jamie Cruz|BSIT B|88.00
+2026-003|Taylor Reyes|BSIT B|85.75
+2026-004|Morgan Garcia|BSIT B|90.25
+2026-005|Casey Dela Rosa|BSIT B|87.50
